@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-swarm",
+  "description": "Multi-agent team orchestration for Claude Code. Launch coordinated teams of specialized AI agents with live tmux visibility, project templates, and smart configuration.",
+  "owner": {
+    "name": "Akash-pugazh",
+    "email": "akashpugazh@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-swarm",
+      "description": "Multi-agent team orchestration with /swarm, /swarm-stop, /swarm-status, /swarm-setup, and /swarm-history commands. Launch 3-10 specialized agents in parallel with tmux pane layout, project templates, agent logs, and run history.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akash-pugazh",
+        "email": "akashpugazh@users.noreply.github.com"
+      },
+      "source": "./plugins/claude-swarm",
+      "category": "productivity"
+    }
+  ]
+}

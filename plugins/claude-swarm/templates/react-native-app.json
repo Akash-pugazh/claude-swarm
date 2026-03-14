@@ -1,0 +1,31 @@
+{
+  "name": "react-native-app",
+  "displayName": "React Native Mobile App",
+  "description": "Cross-platform mobile app with navigation, auth, and API integration",
+  "techStack": {
+    "framework": "React Native (Expo)",
+    "language": "TypeScript",
+    "navigation": "React Navigation",
+    "state": "Zustand",
+    "styling": "NativeWind (Tailwind for RN)",
+    "api": "React Query + Axios",
+    "auth": "Expo AuthSession"
+  },
+  "agents": [
+    { "role": "architect", "tasks": ["App architecture", "Navigation structure", "API contracts"] },
+    { "role": "frontend-engineer", "tasks": ["Navigation setup", "Auth screens", "Home screen", "Profile screen", "UI component library"] },
+    { "role": "backend-engineer", "tasks": ["API service layer", "Auth integration", "Offline storage", "Push notifications"] },
+    { "role": "test-lead", "tasks": ["Test setup", "Component tests", "E2E test plan"] },
+    { "role": "tech-writer", "tasks": ["README", "Setup guide", "App store submission checklist"] }
+  ],
+  "features": [
+    "Onboarding flow",
+    "Email/password + social login",
+    "Tab-based navigation",
+    "Pull-to-refresh lists",
+    "Push notifications",
+    "Offline mode with sync",
+    "Dark/light theme",
+    "App store ready assets"
+  ]
+}

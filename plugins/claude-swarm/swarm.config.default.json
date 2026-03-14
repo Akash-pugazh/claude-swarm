@@ -1,0 +1,74 @@
+{
+  "$schema": "https://github.com/Akash-pugazh/claude-swarm/blob/main/plugins/claude-swarm/swarm.config.schema.json",
+  "_docs": "Copy this file to your project root as swarm.config.json to customize swarm behavior.",
+
+  "team": {
+    "minAgents": 3,
+    "maxAgents": 10,
+    "defaultRoles": [],
+    "excludeRoles": [],
+    "preferredModel": {
+      "_docs": "Override models per role. Options: opus, sonnet, haiku",
+      "architect": "opus",
+      "researcher": "haiku",
+      "test-lead": "sonnet",
+      "tech-writer": "sonnet",
+      "default": "sonnet"
+    }
+  },
+
+  "templates": {
+    "directory": "./templates",
+    "default": null
+  },
+
+  "tmux": {
+    "enabled": true,
+    "layout": "left-right",
+    "mainPanePercent": 50,
+    "maxPanesPerRow": 3,
+    "paneShortcuts": {
+      "_docs": "Keyboard shortcuts for pane navigation (prefix + key)",
+      "nextPane": "n",
+      "prevPane": "p",
+      "mainPane": "m",
+      "toggleZoom": "z"
+    }
+  },
+
+  "logs": {
+    "enabled": true,
+    "directory": ".swarm/logs",
+    "verbose": false
+  },
+
+  "history": {
+    "enabled": true,
+    "directory": ".swarm/history",
+    "maxEntries": 50
+  },
+
+  "notifications": {
+    "sound": true,
+    "desktop": true,
+    "onComplete": true,
+    "onError": true,
+    "onAgentFinish": false
+  },
+
+  "statusLine": {
+    "enabled": true,
+    "format": "[Swarm: {completed}/{total} tasks | {activeAgents} agents]"
+  },
+
+  "customRoles": {
+    "_docs": "Define custom agent roles. Each role needs a name, specialty, and prompt.",
+    "_example": {
+      "ml-engineer": {
+        "specialty": "Machine learning, model training, data pipelines",
+        "useWhen": "Project involves ML models or data processing",
+        "systemPrompt": "You are an ML engineer specializing in..."
+      }
+    }
+  }
+}

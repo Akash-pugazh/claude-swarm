@@ -1,0 +1,36 @@
+{
+  "name": "python-api",
+  "displayName": "Python REST API",
+  "description": "Production-ready REST API with FastAPI, PostgreSQL, and Docker",
+  "techStack": {
+    "framework": "FastAPI",
+    "language": "Python 3.12",
+    "database": "PostgreSQL",
+    "orm": "SQLAlchemy + Alembic",
+    "auth": "JWT (python-jose)",
+    "validation": "Pydantic v2",
+    "deployment": "Docker",
+    "testing": "pytest + httpx"
+  },
+  "agents": [
+    { "role": "architect", "tasks": ["Database schema", "API design (OpenAPI)", "Architecture docs"] },
+    { "role": "backend-engineer", "tasks": ["Project setup", "Auth system", "CRUD endpoints", "Middleware", "Background tasks"] },
+    { "role": "devops-engineer", "tasks": ["Docker Compose", "Dockerfile", "CI/CD", "Alembic migrations"] },
+    { "role": "test-lead", "tasks": ["Test setup", "Unit tests", "Integration tests", "Load tests"] },
+    { "role": "tech-writer", "tasks": ["README", "API docs", "Setup guide"] }
+  ],
+  "features": [
+    "JWT authentication with refresh tokens",
+    "Role-based access control",
+    "CRUD operations with pagination",
+    "Request validation with Pydantic",
+    "Database migrations with Alembic",
+    "Background task queue (Celery/ARQ)",
+    "Rate limiting",
+    "Health check endpoint",
+    "OpenAPI documentation"
+  ],
+  "schema": {
+    "models": ["User", "Role", "Permission", "AuditLog", "APIToken"]
+  }
+}

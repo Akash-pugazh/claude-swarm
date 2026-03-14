@@ -1,0 +1,9 @@
+{
+  "name": "claude-swarm",
+  "description": "Multi-agent team orchestration for Claude Code. Launch coordinated teams of 3-10 specialized AI agents that work in parallel with live tmux pane visibility.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Akash-pugazh",
+    "email": "akashpugazh@users.noreply.github.com"
+  }
+}

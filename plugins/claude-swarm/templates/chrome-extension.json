@@ -1,0 +1,30 @@
+{
+  "name": "chrome-extension",
+  "displayName": "Chrome Extension",
+  "description": "Manifest V3 Chrome extension with popup, options page, and background service worker",
+  "techStack": {
+    "framework": "React + Vite",
+    "language": "TypeScript",
+    "manifest": "Manifest V3",
+    "styling": "Tailwind CSS",
+    "state": "Zustand",
+    "bundler": "Vite with CRXJS"
+  },
+  "agents": [
+    { "role": "architect", "tasks": ["Extension architecture", "Manifest config", "Message passing design"] },
+    { "role": "frontend-engineer", "tasks": ["Popup UI", "Options page", "Content script UI", "Component library"] },
+    { "role": "backend-engineer", "tasks": ["Background service worker", "Storage API wrapper", "Content scripts", "Message handlers"] },
+    { "role": "test-lead", "tasks": ["Test setup", "Unit tests", "Manual test plan"] },
+    { "role": "tech-writer", "tasks": ["README", "Chrome Web Store listing copy", "Privacy policy template"] }
+  ],
+  "features": [
+    "Popup interface",
+    "Options/settings page",
+    "Content script injection",
+    "Background service worker",
+    "Chrome storage sync",
+    "Message passing (popup <-> background <-> content)",
+    "Context menu integration",
+    "Keyboard shortcuts"
+  ]
+}

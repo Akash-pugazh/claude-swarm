@@ -1,0 +1,35 @@
+{
+  "name": "nextjs-saas",
+  "displayName": "Next.js SaaS Starter",
+  "description": "Full-stack SaaS application with auth, payments, dashboard, and API",
+  "techStack": {
+    "framework": "Next.js 14 (App Router)",
+    "language": "TypeScript",
+    "styling": "Tailwind CSS + shadcn/ui",
+    "database": "PostgreSQL",
+    "orm": "Prisma",
+    "auth": "NextAuth.js",
+    "payments": "Stripe",
+    "deployment": "Docker"
+  },
+  "agents": [
+    { "role": "architect", "tasks": ["Database schema", "API design", "Architecture docs"] },
+    { "role": "backend-engineer", "tasks": ["Auth system", "Stripe integration", "API routes", "Server actions"] },
+    { "role": "frontend-engineer", "tasks": ["Landing page", "Dashboard", "Settings page", "Billing page", "UI components"] },
+    { "role": "devops-engineer", "tasks": ["Docker Compose", "Dockerfile", "CI/CD pipeline", "Environment config"] },
+    { "role": "test-lead", "tasks": ["Test setup", "Unit tests", "Integration tests"] },
+    { "role": "tech-writer", "tasks": ["README", "API docs", "Setup guide"] }
+  ],
+  "features": [
+    "User registration and login (email/password + OAuth)",
+    "Subscription billing with Stripe",
+    "Admin dashboard with analytics",
+    "Team/organization management",
+    "API with rate limiting",
+    "Email notifications",
+    "Dark/light theme"
+  ],
+  "schema": {
+    "models": ["User", "Organization", "Subscription", "Invoice", "ApiKey", "AuditLog"]
+  }
+}

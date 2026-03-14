@@ -1,0 +1,33 @@
+{
+  "name": "fullstack-monorepo",
+  "displayName": "Fullstack Monorepo (Turborepo)",
+  "description": "Monorepo with shared packages, web app, API server, and mobile app",
+  "techStack": {
+    "monorepo": "Turborepo",
+    "web": "Next.js 14",
+    "api": "Express + tRPC",
+    "mobile": "React Native (Expo)",
+    "language": "TypeScript",
+    "database": "PostgreSQL + Prisma",
+    "styling": "Tailwind CSS",
+    "deployment": "Docker + Vercel"
+  },
+  "agents": [
+    { "role": "architect", "tasks": ["Monorepo structure", "Shared package design", "Database schema", "tRPC router design"] },
+    { "role": "frontend-engineer", "tasks": ["Web app pages", "Shared UI component library", "Mobile screens"] },
+    { "role": "backend-engineer", "tasks": ["API server setup", "tRPC procedures", "Auth system", "Prisma schema"] },
+    { "role": "devops-engineer", "tasks": ["Turborepo config", "Docker Compose", "CI/CD pipeline", "Deploy scripts"] },
+    { "role": "test-lead", "tasks": ["Test infrastructure", "Shared test utils", "Unit + integration tests"] },
+    { "role": "tech-writer", "tasks": ["README", "Contributing guide", "Package docs"] }
+  ],
+  "features": [
+    "Shared TypeScript config",
+    "Shared UI component library",
+    "Shared validation schemas (Zod)",
+    "Type-safe API with tRPC",
+    "Unified auth across web + mobile",
+    "Prisma with shared database package",
+    "Turborepo task pipeline (build, test, lint)",
+    "Docker Compose for local development"
+  ]
+}
